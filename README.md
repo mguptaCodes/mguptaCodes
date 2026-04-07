@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+Student working on various projects.  
+Interested in learning new things and improving step by step.  
+This space is mainly for practice and experimentation.
 <!--
 **mguptaCodes/mguptaCodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
